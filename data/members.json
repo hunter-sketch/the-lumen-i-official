@@ -1,0 +1,97 @@
+{
+  "members": [
+    {
+      "id": "sayan-ahmed",
+      "name": "SAYAN AHMED",
+      "fullName": "Rabiul Islam",
+      "stageName": "Sayan Ahmed",
+      "birthDate": "2002-11-19",
+      "age": 24,
+      "role": "Founder & Creative Director",
+      "profession": [
+        "Choreographer",
+        "Dancer"
+      ],
+      "leadership": true,
+      "photo": "assets/members/sayan-ahmed.webp",
+      "photoStatus": "pending"
+    },
+    {
+      "id": "rahul",
+      "name": "RAHUL",
+      "fullName": "Golam A Mohammad Shanto",
+      "stageName": "Rahul",
+      "birthDate": "2004-12-21",
+      "age": 22,
+      "role": "Co-Founder & Choreographer",
+      "leadership": true,
+      "photo": "assets/members/rahul.webp",
+      "photoStatus": "pending"
+    },
+    {
+      "id": "chinta",
+      "name": "CHINTA",
+      "fullName": "Taskia Ahmed Bindu",
+      "stageName": "Chinta",
+      "birthDate": "2013-03-20",
+      "age": 13,
+      "role": "Lead Choreographer & Main Dancer",
+      "photo": "assets/members/chinta.webp",
+      "photoStatus": "received"
+    },
+    {
+      "id": "nafiza",
+      "name": "NAFIZA",
+      "fullName": "Arisha Siddika Nafiza",
+      "stageName": "Nafiza",
+      "birthDate": "2008-01-30",
+      "age": 18,
+      "role": "Choreographer",
+      "photo": "assets/members/nafiza.webp",
+      "photoStatus": "received"
+    },
+    {
+      "id": "meherin",
+      "name": "MEHERIN",
+      "fullName": "Meherin Nesa",
+      "stageName": "Meherin",
+      "birthDate": "2009-11-24",
+      "age": 17,
+      "role": "Visual Artist & Dancer",
+      "photo": "assets/members/meherin.webp",
+      "photoStatus": "received"
+    },
+    {
+      "id": "sam",
+      "name": "SAM",
+      "fullName": "Sotta Lok",
+      "stageName": "SAM",
+      "birthDate": "2001-07-18",
+      "role": "Face of the Crew & Performer",
+      "photo": "assets/members/sam.webp",
+      "photoStatus": "received"
+    },
+    {
+      "id": "oyshi",
+      "name": "OYSHI",
+      "fullName": "Oyshi Chakma",
+      "stageName": "Oyshi",
+      "birthDate": "2007-03-30",
+      "age": 19,
+      "role": "Visual Artist & Dancer",
+      "photo": "assets/members/oyshi.webp",
+      "photoStatus": "received"
+    },
+    {
+      "id": "jush",
+      "name": "JUSH",
+      "fullName": "Halima Akter",
+      "stageName": "Jush",
+      "birthDate": "2005-02-05",
+      "age": 21,
+      "role": "Lead Choreographer & Dancer",
+      "photo": "assets/members/jush.webp",
+      "photoStatus": "received"
+    }
+  ]
+}
