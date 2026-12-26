@@ -13,8 +13,8 @@
         "Dancer"
       ],
       "leadership": true,
-      "photo": "assets/members/sayan-ahmed.webp",
-      "photoStatus": "pending"
+      "photo": "https://yrglogrpvjehoqqejkgd.supabase.co/storage/v1/object/public/lumen-i-media/Sayan-ahmed.webp",
+      "photoStatus": "uploaded"
     },
     {
       "id": "rahul",
@@ -25,8 +25,8 @@
       "age": 22,
       "role": "Co-Founder & Choreographer",
       "leadership": true,
-      "photo": "assets/members/rahul.webp",
-      "photoStatus": "pending"
+      "photo": "https://yrglogrpvjehoqqejkgd.supabase.co/storage/v1/object/public/lumen-i-media/Rahul.webp",
+      "photoStatus": "uploaded"
     },
     {
       "id": "chinta",
@@ -36,8 +36,8 @@
       "birthDate": "2013-03-20",
       "age": 13,
       "role": "Lead Choreographer & Main Dancer",
-      "photo": "assets/members/chinta.webp",
-      "photoStatus": "received"
+      "photo": "https://yrglogrpvjehoqqejkgd.supabase.co/storage/v1/object/public/lumen-i-media/Chinta.webp",
+      "photoStatus": "uploaded"
     },
     {
       "id": "nafiza",
@@ -47,8 +47,8 @@
       "birthDate": "2008-01-30",
       "age": 18,
       "role": "Choreographer",
-      "photo": "assets/members/nafiza.webp",
-      "photoStatus": "received"
+      "photo": "https://yrglogrpvjehoqqejkgd.supabase.co/storage/v1/object/public/lumen-i-media/Nafiza.webp",
+      "photoStatus": "uploaded"
     },
     {
       "id": "meherin",
@@ -58,8 +58,8 @@
       "birthDate": "2009-11-24",
       "age": 17,
       "role": "Visual Artist & Dancer",
-      "photo": "assets/members/meherin.webp",
-      "photoStatus": "received"
+      "photo": "https://yrglogrpvjehoqqejkgd.supabase.co/storage/v1/object/public/lumen-i-media/Meherin.webp",
+      "photoStatus": "uploaded"
     },
     {
       "id": "sam",
@@ -68,8 +68,8 @@
       "stageName": "SAM",
       "birthDate": "2001-07-18",
       "role": "Face of the Crew & Performer",
-      "photo": "assets/members/sam.webp",
-      "photoStatus": "received"
+      "photo": "https://yrglogrpvjehoqqejkgd.supabase.co/storage/v1/object/public/lumen-i-media/sam.webp",
+      "photoStatus": "uploaded"
     },
     {
       "id": "oyshi",
@@ -79,8 +79,8 @@
       "birthDate": "2007-03-30",
       "age": 19,
       "role": "Visual Artist & Dancer",
-      "photo": "assets/members/oyshi.webp",
-      "photoStatus": "received"
+      "photo": "https://yrglogrpvjehoqqejkgd.supabase.co/storage/v1/object/public/lumen-i-media/Oyshi.webp",
+      "photoStatus": "uploaded"
     },
     {
       "id": "jush",
@@ -90,8 +90,8 @@
       "birthDate": "2005-02-05",
       "age": 21,
       "role": "Lead Choreographer & Dancer",
-      "photo": "assets/members/jush.webp",
-      "photoStatus": "received"
+      "photo": "https://yrglogrpvjehoqqejkgd.supabase.co/storage/v1/object/public/lumen-i-media/Jush.webp",
+      "photoStatus": "uploaded"
     }
   ]
 }
